@@ -52,8 +52,10 @@ One of the core maintainers of [Orange Unified Design System](https://github.com
 
 <!-- Current personal active projects -->
 <details>
-  <summary>Current personal projects (2)</summary>
+  <summary>Current personal projects (4)</summary>
   
+  - [Alom](https://codeberg.org/pylapp/Alom)
+  - [Brut to Suit](https://codeberg.org/pylapp/brut-to-suit)
   - [MISO iOS](https://github.com/pylapp/miso-ios)
   - [Tips'n'tools](https://codeberg.org/pylapp/Tips-tools)
 </details>
